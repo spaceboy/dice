@@ -26,9 +26,9 @@ jobs:
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        # Změna z @v3 na @v4 vyřeší chybu s chybějícím artifaktem
+        uses: actions/upload-pages-artifact@v4
         with:
-          # Zde je definována vaše složka www
           path: './www'
       - name: Deploy to GitHub Pages
         id: deployment
